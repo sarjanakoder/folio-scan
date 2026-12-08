@@ -1,6 +1,6 @@
 // Source images are immutable. Drafts and saved versions refer to their asset
 // keys, so opening a document never copies or overwrites its original photos.
-const DATABASE = 'folio-scan@' + new URL('../', import.meta.url).pathname;
+const DATABASE = 'folio-scan@' + new URL('./', import.meta.url).pathname;
 let db, revision = 0, queue = Promise.resolve(), conflicted = false;
 const stash = new Map();
 export const remember = (id, blob) => stash.set(id, blob);

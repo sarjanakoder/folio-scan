@@ -1,11 +1,11 @@
 /* Increment VERSION whenever shipping a changed shell or dependency. */
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const PREFIX = 'folio-scan:' + self.registration.scope + ':';
 const CACHE = PREFIX + VERSION;
 const FILES = ['index.html', 'styles.css', 'app.js', 'manifest.json', 'vision-worker.js',
-  'js/camera.js', 'js/crop.js', 'js/export.js', 'js/icons.js', 'js/imaging.js', 'js/store.js',
-  'vendor/opencv.js', 'vendor/pdf-lib.min.js', 'icons/icon-192.png', 'icons/icon-512.png',
-  'icons/maskable-512.png', 'icons/apple-touch.png'];
+  'camera.js', 'crop.js', 'export.js', 'icons.js', 'imaging.js', 'store.js',
+  'opencv.js', 'pdf-lib.min.js', 'icon-192.png', 'icon-512.png',
+  'maskable-512.png', 'apple-touch.png'];
 const local = file => new URL(file, self.registration.scope).href;
 self.addEventListener('install', event => {
   // addAll fails the whole install when any dependency can't be cached.

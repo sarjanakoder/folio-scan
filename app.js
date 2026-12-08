@@ -1,9 +1,9 @@
-import * as storage from './js/store.js';
-import {DEFAULT_CORNERS, NEUTRAL, copy, decode, encode, engine, renderPage, resize, validCorners, vision} from './js/imaging.js';
-import {buildPDF, canShare, deliver, download, fileName, readable} from './js/export.js';
-import {cameraScreen} from './js/camera.js';
-import {mountCrop} from './js/crop.js';
-import {icon} from './js/icons.js';
+import * as storage from './store.js';
+import {DEFAULT_CORNERS, NEUTRAL, copy, decode, encode, engine, renderPage, resize, validCorners, vision} from './imaging.js';
+import {buildPDF, canShare, deliver, download, fileName, readable} from './export.js';
+import {cameraScreen} from './camera.js';
+import {mountCrop} from './crop.js';
+import {icon} from './icons.js';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), controls = $('controls'), strip = $('strip');

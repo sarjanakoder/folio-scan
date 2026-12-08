@@ -42,7 +42,7 @@ export function engine() {
       pending.clear();
       worker?.terminate(); worker = null;
     }
-    worker = new Worker(new URL('../vision-worker.js', import.meta.url));
+    worker = new Worker(new URL('./vision-worker.js', import.meta.url));
     timer = setTimeout(() => fail('The scan engine took too long. Reload to retry.'), 90000);
     worker.onerror = () => fail('The scan engine could not start. Reload or use a current browser.');
     worker.onmessage = ({data}) => {

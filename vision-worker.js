@@ -1,7 +1,7 @@
 /* OpenCV owns WASM memory. Release native objects after every job, including failures. */
 'use strict';
 try {
-  importScripts('./vendor/opencv.js');
+  importScripts('./opencv.js');
   if (self.cv.Mat) self.postMessage({type: 'ready'});
   else self.cv.then(() => self.postMessage({type: 'ready'})); // Emscripten thenable
 } catch (error) {
