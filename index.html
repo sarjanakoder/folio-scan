@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f0"><meta name="description" content="Capture, straighten and save multipage documents on your device.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/apple-touch.png">
+<link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./styles.css">
+<title>Folio Scan · Document scanner</title>
+</head><body>
+<header class="mast"><div class="mast-inner">
+  <a class="brand" href="./" aria-label="Folio Scan home" id="home"><span class="brand-mark" data-icon="scan"></span>Folio<span class="brand-light">Scan</span></a>
+  <div class="mast-tools"><span id="offline" class="status">Preparing offline access</span><button id="library-btn" class="plain"><i data-icon="library"></i>My Scans</button></div>
+</div></header>
+<main>
+  <div class="title-row"><div><div class="section-label" id="section-label">Scanner</div><h1 id="title">Capture a page</h1></div>
+    <span class="meta" id="draft-status" role="status"></span></div>
+  <p id="alert" role="alert" hidden></p>
+  <div id="workspace" class="workspace">
+    <section id="stage" class="stage" aria-label="Scan preview"></section>
+    <aside class="panel" id="controls" aria-label="Scan controls"></aside>
+  </div>
+  <section id="strip-wrap" class="strip-wrap"><div class="strip-head"><h2>Page tray <span class="count" id="page-count">0</span></h2><button id="manage" class="text-button">Manage pages</button></div>
+    <div id="strip" class="strip"></div></section>
+  <section id="library" hidden></section>
+</main>
+<nav id="steps" aria-label="Scanner toolbar"></nav>
+<input type="file" id="gallery" accept="image/*" hidden>
+<dialog id="dialog"><form id="dialog-form"><h2 id="dialog-title"></h2><p id="dialog-body"></p><label id="dialog-label" hidden>Name<input id="dialog-input" maxlength="110"></label><div class="actions"><button id="dialog-cancel" type="button" class="secondary">Cancel</button><button id="dialog-ok" class="primary" type="submit">Continue</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript>Enable JavaScript to use Folio Scan.</noscript>
+<script defer src="./vendor/pdf-lib.min.js"></script><script type="module" src="./app.js"></script>
+</body></html>
